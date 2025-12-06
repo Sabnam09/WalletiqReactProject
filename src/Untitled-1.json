@@ -1,0 +1,27 @@
+{
+    "result": true,
+    "message": "Registration Successfully!!",
+    "status": 200,
+    "data": {
+        "name": "Sabnam",
+        "email": "sab@gmail.comdwew",
+        "phone_number": "7999376952",
+        "updated_at": "2024-11-05T14:54:27.000000Z",
+        "created_at": "2024-11-05T14:54:27.000000Z",
+        "id": 4
+    }
+}
+
+
+
+{
+    "user_id": "3",
+    "listing_type  ": "rental",
+    "property_type ": "school",
+    "bedroom ": "10",
+    "floors ": "3",
+    "building_status ": "selling",
+    "sq_ft  ": "500",
+    "asking_price  ": "12000000",
+    "phone_number  ": "7999376951"
+}
